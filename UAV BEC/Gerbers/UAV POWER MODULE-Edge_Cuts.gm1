@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-11-30T10:29:18+08:00*%
+%TF.ProjectId,UAV POWER MODULE,55415620-504f-4574-9552-204d4f44554c,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-11-30 10:29:18*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X73600000Y-31610000D02*
+X183600000Y-31610000D01*
+X183600000Y-69610000D01*
+X73600000Y-69610000D01*
+X73600000Y-31610000D01*
+M02*
